@@ -1,3 +1,3 @@
-for _ in range(10):
+while 1:
     print('67')
 
