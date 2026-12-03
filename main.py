@@ -1,1 +1,3 @@
-print('67')
+for _ in range(10):
+    print('67')
+
